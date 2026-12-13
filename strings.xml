@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Hace los gestos de deslizar sobre los toggles del juego.</string>
+</resources>
